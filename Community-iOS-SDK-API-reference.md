@@ -5,7 +5,7 @@ The `li-ios-sdk` package includes API providers and utility methods. This guide 
 * [Provider index](#provider-index)
 * [About the data models](#about-the-data-models)
 * [Using the API providers](#using-the-api-providers) 
-* [About the custom providers](#about-the-custom-providers)
+* [Creating custom API providers](#creating-custom-api-providers)
 
 ## About the utility methods
 We provide the following utility method on `LiSDKManager`.
