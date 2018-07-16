@@ -92,7 +92,7 @@ Below is the list of API general providers included with the Community iOS SDK c
     * liSubscriptionDeleteClient(requestParams: LiSubscriptionDeleteClientRequestParams)
     * liUpdateMessageClient(requestParams: LiUpdateMessageClientRequestParams)
     * liUploadImageClient(requestParams: LiUploadImageClientRequestParams)
-* [Custom providers](#about-the-custom-providers)
+* [Custom providers](#creating-custom-api-providers)
     * liGenericDeleteClient( requestParams: LiGenericDeleteClientRequestParams) 
     * liGenericPostClient(requestParams: LiGenericPostClientRequestParams)
     * liGenericPutClient(requestParams: LiGenericPutClientRequestParams)
@@ -404,7 +404,7 @@ LiSDKManager.shared().clientManager.request(client: .liMessagesClient, completio
 })
 ```
 
-## About the custom providers
+## Creating custom API providers
 We have custom GET and POST providers for when you need the freedom to use custom LIQL queries (when using GET) and custom request bodies (when using POST). In the API, the term generic is synonymous with custom. The custom API providers are not dependent on specific models, as is the case for the API providers.
 
 #### liGenericDeleteClient( requestParams: LiGenericDeleteClientRequestParams) 
