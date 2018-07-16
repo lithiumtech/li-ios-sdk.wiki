@@ -36,6 +36,27 @@ Our API providers are designed to meet the general needs of a Community integrat
 
 **Note:** All providers respect the permissions assigned to the user in context based on their role(s) in Community. 
 
+### Building the client request
+Almost every client requires a set of parameters. Each time you call a client, you first build your parameters by instantiating a parameter object specific to the provider you want to use. Every parameter object can throw an error (`LiError.invalidArgument(errorMessage: String)`) if invalid parameters are passed to the object, so make sure you wrap the initalization in a `try` `catch` block.  Then, you build the client request using `LiSDKManager.shared().liClientManager.request`, calling the desired provider method and passing the parameters as `requestParams`.
+
+For example, our `liCategoryBoardsClient` provider retrieves all boards in a given category. It uses `LiCategoryBoardsClientRequestParams` to build and pass the required parameters.
+
+We build the parameters like this:
+
+```
+do {
+    let requestParams = try LiCategoryBoardsClientRequestParams(categoryId: category)
+} catch LiError.invalidArgument(let errorMessage) {
+    //Handle error
+}
+```
+
+Then, we build the client request like this using the `liCategoryBoardsClient` provider: 
+
+```
+LiSDKManager.shared().liClientManager.request(client: .liCategoryBoardsClient(requestParams: requestParams)
+```
+
 ## Provider index
 Below is the list of API general providers included with the Community iOS SDK core package, including descriptions of the providers and the data model each returns. See [Creating custom API providers](#creating-custom-api-providers) for details about our custom providers.
  
@@ -77,26 +98,7 @@ Below is the list of API general providers included with the Community iOS SDK c
     * liGenericPutClient(requestParams: LiGenericPutClientRequestParams)
     * liGenericGetClient(requestParams: LiGenericLiqlClientRequestParams) 
  
-### Building the client request
-Almost every client requires a set of parameters. Each time you call a client, you first build your parameters by instantiating a parameter object specific to the provider you want to use. Every parameter object can throw an error (`LiError.invalidArgument(errorMessage: String)`) if invalid parameters are passed to the object, so make sure you wrap the initalization in a `try` `catch` block.  Then, you build the client request using `LiSDKManager.shared().liClientManager.request`, calling the desired provider method and passing the parameters as `requestParams`.
 
-For example, our `liCategoryBoardsClient` provider retrieves all boards in a given category. It uses `LiCategoryBoardsClientRequestParams` to build and pass the required parameters.
-
-We build the parameters like this:
-
-```
-do {
-    let requestParams = try LiCategoryBoardsClientRequestParams(categoryId: category)
-} catch LiError.invalidArgument(let errorMessage) {
-    //Handle error
-}
-```
-
-Then, we build the client request like this using the `liCategoryBoardsClient` provider: 
-
-```
-LiSDKManager.shared().liClientManager.request(client: .liCategoryBoardsClient(requestParams: requestParams)
-```
 
 ## Category and Board providers
 
