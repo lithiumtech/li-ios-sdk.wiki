@@ -3,12 +3,11 @@
 The Lithium Community iOS SDK helps application developers integrate Lithium Community into iOS applications. The SDK provides support for browsing boards, posting and interacting with messages, managing attachments, sending push notifications, and authenticating users. The library includes APIs to interact with Community's APIs.
 This guide provides information about:
 
+* [Community iOS SDK modules](#community-ios-sdk-modules)
 * [Compatibility](#compatibility)
 * [License](#license)
 * [Example app](#example-app)
 * [Documentation and resources](#documentation-and-resources)
-
-The SDK includes an optional [Support UI library](https://github.com/lithiumtech/li-ios-sdk-ui) to add Lithium Community experiences to an existing native iOS application. This UI provides customer support-focused functionality, such as browse-based navigation, keyword search, message posting, and message lists. The UI package supports Forum and Blog conversation styles.
 
 For advanced integration scenarios, you can use the SDK to interact with the [Community API v2](https://community.lithium.com/t5/Developer-Documentation/bd-p/dev-doc-portal?section=commv2&v2.main=gettingstarted).
 
