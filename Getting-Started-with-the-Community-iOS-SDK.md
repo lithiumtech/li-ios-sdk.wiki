@@ -2,11 +2,11 @@ This quick-start guide gets you up and running with the Community iOS SDK.
 
 * [Prerequisites](#prerequisites)
 * [Getting app credentials](#getting-app-credentials) 
-* [Integrating the SDK into your project](#integrating-the-core-sdk-into-your-project)
+* [Integrating the SDK into your project](#integrating-the-sdk-into-your-project)
 * [Configuring access permissions](#configuring-access-permissions)
-* [Adding your credentials](#adding-credentials)
+* [Initializing the SDK with your credentials](#initializing-the-sdk-with-your-credentials)
 * [Starting your project](#starting-your-project)
-* [Next Steps](#next-steps)
+* [Next steps](#next-steps)
 
 ## Prerequisites
 Before starting, this guide assumes you have:
@@ -140,8 +140,8 @@ $ pod update
 
 Continue with [Configuring access permissions](#configuring-access-permissions).
 
-## Configuring access permissions (for LiUIComponents)
-Before you can access a user’s private data, you must first ask the user for permission. We strongly recommend adding the following properties to your Information Property List for your app.
+## Configuring access permissions
+Before you can access a user’s private data when using the LiComponents module, you must first ask the user for permission. We strongly recommend adding the following properties to your Information Property List for your app.
 
 Open `Info.plist` for your project.
 
@@ -152,7 +152,7 @@ Click the **+** icon and the following properties and corresponding values for:
 
 **Note:** Be sure to add a **Value** for each. This is the customer-facing String that displayed to customers asking for their permission for your app to access their devices camera and photo library.
 
-## Initalizing the SDK with your credentials
+## Initializing the SDK with your credentials
 
 Initalize the sdk by calling the `setup` method on `LiSDKManager`.
 `setup` takes in one argument, which is an object of type `LiAppCredentials`.
@@ -174,7 +174,7 @@ do {
 ## Starting your project
 Click **Run** to build and start your project.
 
-## Next Steps
+## Next steps
 At this point, you're up and running with the Community iOS SDK. From here we recommend:
 * Checking out the LithiumExample app bundled with the project to see the SDK and our Support UI in action.
 * Reading about our Core SDK and Support UI features:
