@@ -1,4 +1,4 @@
-This page summarizes the out-of-the-box user interface (UI) components included with the Community Android SDK's `lia-ui` module. For an overview of our API, see [API providers](API-Reference#about-the-api-providers).
+This page summarizes the out-of-the-box user interface (UI) components included with the Community Android SDK's `lia-ui` module. For an overview of our API, see [Community iOS SDK API reference](Community-iOS-SDK-API-reference#about-the-providers).
 
 * [About the view controllers](#about-the-view-controllers)
 * [Understanding the table components](#understanding-the-table-components)
