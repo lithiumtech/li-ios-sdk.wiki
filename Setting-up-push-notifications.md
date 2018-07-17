@@ -2,14 +2,7 @@ The Lithium Community iOS SDK supports [Apple Push Notification (APNs)](https://
 
 * [Before you begin](#before-you-begin)
 * [Set up Apple Push Notification Service](#set-up-apple-push-notification-service)
-    * [Link APNs to Lithium Community](#link-apns-to-lithium-community)
-    * [Register your app to receive notifications](#register-your-app-to-receive-notifications)
-    * [Prepare to receive notifications](#prepare-to-receive-notifications)
-    * [Create alert text strings for your app](#create-alert-text-strings-for-your-app)
-    * [Create a payload](#create-a-payload)
 * [Set up Firebase Cloud Messaging](#set-up-firebase-cloud-messaging)
-   * [Link Firebase to Lithium Community](#link-firebase-to-lithium-community)
-   * [Register your native app with Community](#register-your-native-app-with-community)
 
 ## Before you begin
 
@@ -33,9 +26,11 @@ This guide assumes:
 
 This section describes how to: 
 
-* Link APNs to Lithium Community
-* Register your native app with Community to receive notifications
-* Create localized alert text strings used with your alerts
+* [Link APNs to Lithium Community](#link-apns-to-lithium-community)
+* [Register your app to receive notifications](#register-your-app-to-receive-notifications)
+* [Prepare to receive notifications](#prepare-to-receive-notifications)
+* [Create alert text strings for your app](#create-alert-text-strings-for-your-app)
+* [Create a payload](#create-a-payload)
 
 ### Link APNs to Lithium Community
 
@@ -161,8 +156,8 @@ Here is an example `aps` dictionary used for a Kudos alert.   The `source`, `typ
 ## Set up Firebase Cloud Messaging
 This section describes how to:
 
-* Link Firebase to Lithium Community
-* Register your native app with Community
+* [Link Firebase to Lithium Community](#link-firebase-to-lithium-community)
+* [Register your native app with Community](#register-your-native-app-with-community)
 
 ### Link Firebase to Lithium Community
 This section describes how to create the bridge between Firebase and your Community application so that Firebase directs notifications from Community to your native app. You'll need to generate a server key in Firebase and add that server key to Community Admin.
