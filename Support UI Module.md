@@ -6,10 +6,10 @@ This guide includes:
 * [Getting the Support UI package](#getting-the-support-ui-package)
 * [Getting Started with the Support UI](#getting-started-with-the-support-ui)
 * [Launch the UI](#launch-the-ui)
-* [Next Steps](#next-steps)
+* [Next steps](#next-steps)
 
 ## Get the Support UI package
-If you have not already done so, clone the `li-ios-sdk` package. Follow the instructions for adding the SDK project and dependencies in [Getting Started with the Community iOS SDK](https://github.com/lithiumtech/li-ios-sdk/wiki/Getting-Started-with-the-Community-iOS-SDK).
+If you have not already done so, clone the `li-ios-sdk` package. Follow the instructions for adding the SDK project and dependencies in [Getting Started with the Community iOS SDK](Getting-Started-with-the-Community-iOS-SDK).
 
 ## Getting Started with the Support UI
 The following example shows how to start our Support UI. It is similar to what you'll see in our LithiumExample app. We recommend reviewing our example app before starting SDK development.
@@ -49,7 +49,7 @@ class ViewController: UIViewController  {
 }
 ```
 
-## Next Steps
+## Next steps
 At this point, you can build and run your app.
 
 See [Community iOS SDK UI components](Support-UI-Components) for descriptions of our UI elements and view controllers.
