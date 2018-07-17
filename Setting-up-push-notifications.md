@@ -174,7 +174,6 @@ This section describes how to create the bridge between Firebase and your Commun
 1. Click **Save**. 
 
 
-
 ### Register your native app with Community
 
 At this point, you have enabled Firebase push notifications for your Community integration. See the Firebase documentation for instructions to [register for remote notifications](https://firebase.google.com/docs/cloud-messaging/ios/client#register_for_remote_notifications) and [access registration tokens](https://firebase.google.com/docs/cloud-messaging/ios/client#access_the_registration_token).
