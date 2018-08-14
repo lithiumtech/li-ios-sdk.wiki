@@ -113,8 +113,8 @@ Create the following keys in your project's `Localizable.strings` file for each 
 | LiKudoAlertTitle   | The title of the alert sent when a user receives kudos in the community   | "LiKudoAlertTitle" = "You Got Kudos!";  |
 | LiKudoAlertBody | The body of the kudos alert | "LiKudoAlertBody" = "%@ kudoed your message"; |
 | LiMessageAlertTitle | The title of the alert sent when some replied to a user's post | "LiMessageAlertTitle" = "Reply"; 
-| LiMessageAlertBody | The body of the reply alert | "LiKudoAlertBody" = "%@ replied to your message"; |
-| LiSolutionAlertTitle | The title of the alert sent when a user's post is accepted as a solution | "LiSolutionAlertBody" = "%@ accepted your post as a solution"; |
+| LiMessageAlertBody | The body of the reply alert | "LiMessageAlertBody" = "%@ replied to your message"; |
+| LiSolutionAlertTitle | The title of the alert sent when a user's post is accepted as a solution | "LiSolutionAlertTitle" = "Solution accepted!"; |
 | LiSolutionAlertBody | The body of the accepted solution alert | "LiSolutionAlertBody" = "%@ accepted your post as a solution"; |
 | LiTopicAlertTitle | The title of the alert sent when a new topic message is posted to a board the user subscribes to. | "LiTopicAlertTitle" = "New Topic Posted"; |
 | LiTopicAlertBody | The body of the alert sent when a new topic message is posted to a board the user subscribes to. |  |
