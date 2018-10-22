@@ -132,8 +132,6 @@ Community backend generates and sends the payload for you based on keys and argu
 
 Here is an example `aps` dictionary used for a Kudos alert.   The `source`, `type`, `message`, `from`, and `fromId` entries are Community app-specific data required by your app for the alert. The app-specific keys are the same for every notification type.  
 
-**Note:** The examples include whitespace and line breaks for readability. As a best practice, omit whitespace and line breaks to reduce the size of the payload.
-
 
 ```
 {
