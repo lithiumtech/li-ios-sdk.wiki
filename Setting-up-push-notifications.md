@@ -119,8 +119,8 @@ Create the following keys in your project's `Localizable.strings` file for each 
 | LiTopicAlertTitle | The title of the alert sent when a new topic message is posted to a board the user subscribes to. | "LiTopicAlertTitle" = "New Topic Posted"; |
 | LiTopicAlertBody | The body of the alert sent when a new topic message is posted to a board the user subscribes to. |  |
 
-### Create a payload
-mPushy generates and sends the payload for you based on keys and arguments defined in a dictionary called `aps`. The following table lists the `title-loc-key`, `loc-key`, and `loc-args` required for each type of notification supported by the Community iOS SDK. Notice that `title-loc-key` and `loc-key` pull their value from the localized strings you created in [Create alert text strings for your app](#create-alert-text-strings-for-your-app).
+### Notification payload
+Community backend generates and sends the payload for you based on keys and arguments defined in a dictionary called `aps`. The following table lists the `title-loc-key`, `loc-key`, and `loc-args` required for each type of notification supported by the Community iOS SDK. Notice that `title-loc-key` and `loc-key` pull their value from the localized strings you created in [Create alert text strings for your app](#create-alert-text-strings-for-your-app).
 
 | Notification Type | title-loc-key | loc-key | loc-args |
 | -------- | ---------- | ----------| ---------- |
