@@ -43,7 +43,7 @@ Copyright 2018 Lithium Technologies
 
 ## Documentation and resources
 
-* [Getting Started](Getting-Started) - provides a quick start guide
+* [Getting Started](https://github.com/lithiumtech/li-ios-sdk/wiki/Getting-Started-with-the-Community-iOS-SDK) - provides a quick start guide
 * [API reference](API-Reference) - provides reference material for the API, utility methods, and examples for using, customizing, and creating your own APIs
 * [Initializing the SDK](Initializing-the-SDK) - provides initialization examples
 * [Authenticating a user](Authenticating-a-user) - describes the authentication options supported by the SDK
