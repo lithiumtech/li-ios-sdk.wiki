@@ -13,7 +13,7 @@ Before starting, this guide assumes you have:
 * Access to a Lithium Community instance running version 18.4 or later
 * A Community user account with the **Manage API Apps**  permissions granted in Community Admin 
 * Xcode version 8+ 
-* iOS 9 and above
+* Supports iOS 9 and above
 
 ## Getting app credentials 
 
@@ -117,7 +117,7 @@ Install CocoaPods using the following command:
 $ gem install cocoapods
 ```
 
-Navigate to the directory that contains your project and create a new file called `Podfile`. You can do this either with `pod init` or open an existing Podfile and then add `pod 'LiCore'` and `pod 'LiUIComponents'`(optional) to the main loop. Your `Podfile` will look similar to this:
+Navigate to the directory that contains your project and creates a new file called `Podfile`. You can do this either with `pod init` or open an existing Podfile and then add `pod 'LiCore'` and `pod 'LiUIComponents'`(optional) to the main loop. Your `Podfile` will look similar to this:
 
 ```
 use_frameworks!
@@ -155,7 +155,7 @@ Click the **+** icon and the following properties and corresponding values for:
 
 ## Initializing the SDK with your credentials
 
-Initalize the sdk by calling the `setup` method on `LiSDKManager`.
+Initialize the SDK by calling the `setup` method on `LiSDKManager`.
 `setup` takes in one argument, which is an object of type `LiAppCredentials`.
 Create an object of  `LiAppCredentials` using your credentials.
 
