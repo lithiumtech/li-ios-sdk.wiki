@@ -13,6 +13,7 @@ Before starting, this guide assumes you have:
 * Access to a Lithium Community instance running version 18.4 or later
 * A Community user account with the **Manage API Apps**  permissions granted in Community Admin 
 * Xcode version 8+ 
+* iOS 9 and above
 
 ## Getting app credentials 
 
