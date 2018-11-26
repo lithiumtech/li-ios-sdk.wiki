@@ -39,7 +39,7 @@ The SDK launches the Lithium Registration login flow with `LiLoginViewController
     * For LithiumSSO or a custom SSO integration, initialize login using `LiSDKManager.shared().liAuthManager.initLoginFlow(from: self, withSSOToken: `your sso token`)`.
 1. Call `function login(status: Bool, errorMessage: String?)` to determine successful login and return an appropriate error messages if unsuccessful.
 
-This example initiates the SSO login flow when the user taps a Login button. Upon successful login, the app instantiates the `LiHomeViewController`, the landing page if using the Support UI.
+This example initiates the Lithium Registration login flow when the user taps a Login button. Upon successful login, the app instantiates the `LiHomeViewController`, the landing page if using the Support UI.
 
 ```
 import UIKit
@@ -55,6 +55,7 @@ class ViewController: UIViewController, LiAuthorizationDelegate  {
         // Initiate the login flow
         LiSDKManager.shared().liAuthManager.initLoginFlow(from: self, withSSOToken: nil, deviceToken: deviceToken, notificationProvider: NotificationProviders.apns)
     }
+
     func login(status: Bool, userId: String?, error: Error?) {
         // A status of true indicates successful login.
         // userId: is the id of the user logged in. This can be used to get user activity and user profile.
