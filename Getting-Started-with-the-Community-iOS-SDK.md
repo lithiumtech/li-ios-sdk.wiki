@@ -180,6 +180,6 @@ At this point, you're up and running with the Community iOS SDK. From here we re
 * Reading about our Core SDK and Support UI features:
     * [API Providers](https://github.com/lithiumtech/li-ios-sdk/wiki/Community-iOS-SDK-API-reference)
     * [Setting up push notifications](https://github.com/lithiumtech/li-ios-sdk/wiki)
-    * [SDK UI Components](https://github.com/lithiumtech/li-ios-sdk/wiki/Community-iOS-SDK-UI-Overview)
+    * [SDK UI Components](https://github.com/lithiumtech/li-ios-sdk/wiki/Support-UI-Components)
 
 If you are new to Lithium Community, take a look at our [Community primer](https://github.com/lithiumtech/li-ios-sdk/wiki/Community-Primer) to learn about key Community API ad platform concepts.
