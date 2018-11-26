@@ -34,9 +34,9 @@ When creating app credentials in Community Admin, you can also configure:
 1. Enter the **Authorization Redirect URL**. This is the redirect URL used for API authentication. For an iOS integration, use the reverse of your Community URL, appended with "://oauth2callback". For example, if your community URL is lithium.community.com, the Authorization Redirect URL would be com.lithium.community://oauth2callback.
 1. (Optional) By default, Support UI components for both forums and blogs are added when you create the app. If you want to disable either the Forum or Blog discussion styles, uncheck the associated **Enabled Discussion Styles** checkbox.
 1. (Optional) If desired, change the default **Response Limit** of items returned from LiQL queries sent by Support UI components. The default is 30 per query. Note that this limit only is reflected in the Support UI views. This setting does not affect results returned by our API Providers.
-1. (Optional) If using APNs, select APNS from the  **Push Notification Adapter** drop-down.
-1. (Optional) If using APNs, add the:
-      1. **Push Notification Key ID** - the APNS_KEY_ID found in the `.p8` file generated from the APNs Auth Key page in your Apple Developer Center
+1. (Optional) If using APNS, select APNS from the  **Push Notification Adapter** drop-down.
+1. (Optional) If using APNS, add the:
+      1. **Push Notification Key ID** - the APNS_KEY_ID found in the `.p8` file generated from the APNS Auth Key page in your Apple Developer Center
       1. **Push Notification Auth Key** - the string value of APNS_AUTH_KEY in the `.p8` file
       1. **Push Notification Team ID** - Your apple developer TEAM_ID. 
       1. **Push Notification Topic ID** - the bundle ID of your app
@@ -45,7 +45,7 @@ When creating app credentials in Community Admin, you can also configure:
 1. Click **Save**.
     
 Your new app appears in the **API Apps** tab. Your credentials, tenant ID, and Community URL are listed next to the app entry. Click **Edit** to edit the app configuration. Click **Delete** to delete your app.
-<img src="https://s3-us-west-2.amazonaws.com/lithium-android-sdk/docs/img/apiAppsTab.png" alt="APNs Keys">
+<img src="https://s3-us-west-2.amazonaws.com/lithium-android-sdk/docs/img/apiAppsTab.png" alt="APNS Keys">
 
 ## Integrating the SDK into your project
 The easiest way to integrate the Community iOS SDK to your project is by using Carthage or CocoaPods. Either option will get you started. Using Carthage requires a few extra steps in XCode.
@@ -54,7 +54,7 @@ The easiest way to integrate the Community iOS SDK to your project is by using C
 * [CocoaPods](#cocoapods)
 
 ### Carthage
-[Carthage](https://github.com/Carthage/Carthage) is a decentralized dependency manager. To integrate the iOS SDK with Carthage, you'll install it and build a Cartfile – a simple text file that tells Carthage which dependencies to install for your project. The Cartfile states the location and name of the dependency, and optionally, which version of the dependency to use.
+[Carthage](https://github.com/Carthage/Carthage) is a decentralized dependency manager. To integrate the iOS SDK with Carthage, you'll need to install it and build a Cartfile – a simple text file that tells Carthage which dependencies to install for your project. The Cartfile states the location and name of the dependency, and optionally, which version of the dependency to use.
 
 You can install Carthage via Homebrew:
 
@@ -141,7 +141,7 @@ $ pod update
 Continue with [Configuring access permissions](#configuring-access-permissions).
 
 ## Configuring access permissions
-Before you can access a user’s private data when using the LiComponents module, you must first ask the user for permission. We strongly recommend adding the following properties to your Information Property List for your app.
+Before you can access a user’s private data when using the LiUIComponents module, you must first ask the user for permission. We strongly recommend adding the following properties to your Information Property List for your app.
 
 Open `Info.plist` for your project.
 
@@ -178,8 +178,8 @@ Click **Run** to build and start your project.
 At this point, you're up and running with the Community iOS SDK. From here we recommend:
 * Checking out the LithiumExample app bundled with the project to see the SDK and our Support UI in action.
 * Reading about our Core SDK and Support UI features:
+    * [API Providers](https://github.com/lithiumtech/li-ios-sdk-core/wiki/Community-iOS-SDK-API-reference)
     * [Setting up push notifications](https://github.com/lithiumtech/li-ios-sdk/wiki)
     * [SDK UI Components](https://github.com/lithiumtech/li-ios-sdk-ui/wiki/Community-iOS-SDK-UI-Overview)
-    * [API Providers](https://github.com/lithiumtech/li-ios-sdk-core/wiki/Community-iOS-SDK-API-reference)
 
 If you are new to Lithium Community, take a look at our [Community primer](https://github.com/lithiumtech/li-ios-sdk/wiki/Community-Primer) to learn about key Community API ad platform concepts.
