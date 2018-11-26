@@ -1,4 +1,4 @@
-The Community Android SDK supports browsing through Lithium Communities irrespective of being a logged-in or an anonymous guest. However, to participate in the community activities like posting a question or blog article, replying to a post, or giving kudos to a post, a user must be a signed-in, registered community member.
+The Community iOS SDK supports browsing through Lithium Communities irrespective of being a logged-in or an anonymous guest. However, to participate in the community activities like posting a question or blog article, replying to a post, or giving kudos to a post, a user must be a signed-in, registered community member.
 
 The SDK supports Lithium Registration and LithiumSSO authentication options. After a user authenticates through one of these options and receives the corresponding access keys, the SDK makes calls to the Community REST APIs on behalf of the logged-in user using those keys.
 
@@ -8,9 +8,9 @@ As we've described in [Getting Started](Getting-Started), the authentication flo
 
 This guide includes:
 * [About authentication options](#about-authentication-options)
-* [Authentication utility methods](#authentication-utility-methods)
 * [Authentication UI](#authentication-ui)
 * [How to authenticate](#how-to-authenticate)
+* [Authentication utility methods](#authentication-utility-methods)
 
 ## About authentication options
 The Community iOS SDK supports the following user authentication options:
@@ -27,25 +27,6 @@ A username, email, and password are required when creating an account, although 
 [LithiumSSO](https://community.lithium.com/t5/Developer-Documentation/bd-p/dev-doc-portal?section=authoverview#lithiumSso) uses a token created using the Community API `LithiumSSOClient` class. (See [LithiumSSO token authentication](https://community.lithium.com/t5/Developer-Documentation/bd-p/dev-doc-portal?section=sso) for sample token-generation code.) After creating the token, store the token as a String in a variable.
 
 In addition to our SSO developer documentation mentioned above, also see our [Administrator's guide](https://community.lithium.com/t5/Single-Sign-On-SSO/About-Single-Sign-On-SSO/ta-p/108917) and our article about [configuration options](https://community.lithium.com/t5/Single-Sign-On-SSO/Configure-SSO-options/ta-p/108915) in Community Admin, located in the Documentation Knowledge Base.
-
-## Authentication utility methods
-Use  `LiSDKManager.shared().liAuthManager.isUserLoggedIn()` to check the login status of a user.
-
-```
-if LiSDKManager.shared().liAuthManager.isUserLoggedIn() {
-  // do something
- 
- 
-} else {
-  // do something else
-}
-```
-
-Use `LiSDKManager.shared().liAuthManager.logoutUser()` to logout a logged in user.
-
-```
-LiSDKManager.shared().liAuthManager.logoutUser()
-```
 
 ## Authentication UI
 The SDK launches the Lithium Registration login flow with `LiLoginViewController` where the user enters a username and password. When using SSO, authentication occurs in the background. We do not allow customization to the Lithium Registration UI at this time.
@@ -98,4 +79,26 @@ LiSDKManager.shared().liAuthManager.initLoginFlow(from: UIViewController, device
 
 ```
 LiSDKManager.shared().liAuthManager.initLoginFlow(from: UIViewController, withSSOToken: String?, deviceToken: String?, notificationProvider: NotificationProviders?)
+```
+## Authentication utility methods
+Use  `LiSDKManager.shared().liAuthManager.isUserLoggedIn()` to check the login status of a user.
+
+```
+if LiSDKManager.shared().liAuthManager.isUserLoggedIn() {
+    // do something
+} else {
+    // do something else
+}
+```
+
+Use `LiSDKManager.shared().liAuthManager.logoutUser()` to logout a logged in user.
+
+```
+LiSDKManager.shared().liAuthManager.logoutUser() { (error: Error?) in 
+    if error == nil {
+        // logout successful
+    } else {
+        // handle error
+    }
+}
 ```
