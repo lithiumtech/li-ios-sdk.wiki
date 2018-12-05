@@ -218,7 +218,14 @@ Returns `[LiFloatedMessage]`
 #### liRepliesClient(requestParams: LiRepliesClientRequestParams)
 Fetches details of child messages (replies or comments, and nested replies and comments) of the specified parent message.
 
-Create parameters with `LiRepliesClientRequestParams(parentId: String)`. Takes `parentId` as a parameter.
+Create parameters with `LiRepliesClientRequestParams(parentId: String, limit: Int, offset: Int)`.
+Pass the following:
+
+* `parentId` - Id of the message.
+* `limit` - Number of items to fetch at once.
+* `offset` - Number of items to skip before returning data. The default value is `0`.
+
+A combination of limit and offset can be used to retrieve replies in a paginated manner.
 
 Returns `[LiMessage]`
 
