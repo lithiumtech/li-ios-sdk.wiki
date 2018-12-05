@@ -1,20 +1,10 @@
 The `li-ios-sdk` package includes API providers and utility methods. This guide provides reference information for the APIs.
 
-* [About the utility methods](#about-the-utility-methods)
 * [About the providers](#about-the-providers)
 * [Provider index](#provider-index)
 * [About the data models](#about-the-data-models)
 * [Using the API providers](#using-the-api-providers) 
 * [Creating custom API providers](#creating-custom-api-providers)
-
-## About the utility methods
-We provide the following utility method on `LiSDKManager`.
-
-
-#### LiSDKManager.shared().liAuthManager.logoutUser()
-Used to check whether a user is logged in.
-
-Returns a boolean. 
 
 ## About the providers
 When using the Community iOS SDK, you can use our out-of-the-box user interface provided by the `li-ios-sdk-ui` library or you can build your own Community integration.
