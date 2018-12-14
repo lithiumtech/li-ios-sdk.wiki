@@ -420,7 +420,7 @@ The following example deletes a message
 // Build the client request parameters
 let requestParams = LiGenericDeleteClientRequestParams(liQueryRequestParams: nil, id: "447", collectionsType: LiClientManager.CollectionsType.messages, subResourcePath: nil)
 
-LiSDKManager.shared().clientManager.request(client: .liGenericDeleteClient(requestParams: liClientRequestParams), completionHandler: { (result: Result<[LiBaseModel]>) in
+LiSDKManager.shared().clientManager.request(client: .liGenericDeleteClient(requestParams: liClientRequestParams), completionHandler: { (result: Result<[LiGenericQueryResponse]>) in
     switch result {
     case .success(let data):
         //Do something on success.
@@ -451,7 +451,7 @@ let additionalHttpHeaders: [String: String] = ["APIVersion": "1.0.1"]
 // Pass the /messages endpoint , the requestBody and the additionalHttpHeaders created earlier.
 let liClientRequestParams = LiGenericPostClientRequestParams(path: "/messages", requestBody: requestBody, additionalHttpHeaders: additionalHttpHeaders)
 
-LiSDKManager.shared().clientManager.request(client: .liGenericPostClient(requestParams: liClientRequestParams), completionHandler: { (result: Result<[LiBaseModel]>) in
+LiSDKManager.shared().clientManager.request(client: .liGenericPostClient(requestParams: liClientRequestParams), completionHandler: { (result: Result<[LiGenericQueryResponse]>) in
     switch result {
     case .success(let data):
         //Do something on success.
@@ -480,7 +480,7 @@ let requestBody: [String: Any] = ["body": "This is an edited reply body", "type"
 // Pass the /messages endpoint and the requestBody created earlier
 let liClientRequestParams =  LiGenericPutClientRequestParams(path: "/messages", requestBody: requestBody, additionalHttpHeaders: nil)
 
-LiSDKManager.shared().clientManager.request(client: .liGenericPutClient(requestParams: liClientRequestParams), completionHandler: { (result: Result<[LiBaseModel]>) in
+LiSDKManager.shared().clientManager.request(client: .liGenericPutClient(requestParams: liClientRequestParams), completionHandler: { (result: Result<[LiGenericQueryResponse]>) in
     switch result {
     case .success(let data):
         //Do something on success.
@@ -505,7 +505,7 @@ let newReplyQuery = "SELECT id, user_context.read, parent.id FROM messages WHERE
 // Create the custom provider client
 let liClientRequestParams = LiGenericLiqlClientRequestParams(liQuery: newReplyQuery)
 
-LiSDKManager.shared().clientManager.request(client: .liGenericGetClient(requestParams: liClientRequestParams), completionHandler: { (result: Result<[LiBaseModel]>) in
+LiSDKManager.shared().clientManager.request(client: .liGenericGetClient(requestParams: liClientRequestParams), completionHandler: { (result: Result<[LiGenericQueryResponse]>) in
     switch result {
     case .success(let data):
         //Do something on success.
