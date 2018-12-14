@@ -89,6 +89,13 @@ func application(_ application: UIApplication,
 }
 ```
 
+Once you obtain the device token, pass the device token as a parameter while performing the login action, as follows:
+ ```
+LiSDKManager.shared().liAuthManager.initLoginFlow(from: self, deviceToken: "<your-device-token>", notificationProvider: NotificationProviders.apns)
+```
+
+On logout lithium backend will clear the user's device token from its storage.
+
 ### Prepare to receive notifications
 Add a callback similar to the example below in `AppDelegate.swift`. It will be invoked when your app receives a push notification from your notification server:
 
