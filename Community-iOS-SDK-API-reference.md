@@ -402,7 +402,7 @@ LiSDKManager.shared().clientManager.request(client: .liMessagesClient, completio
 ```
 
 ## Creating custom API providers
-We have custom GET and POST providers for when you need the freedom to use custom LIQL queries (when using GET) and custom request bodies (when using POST). In the API, the term generic is synonymous with custom. The custom API providers are not dependent on specific models, as is the case for the API providers.
+We have custom GET, PUT, DELETE and POST providers for when you need the freedom to use custom LIQL queries (when using GET) and custom request bodies (when using POST, DELETE and PUT). In the API, the term generic is synonymous with custom. The custom API providers are not dependent on specific models, as is the case for the API providers. All generic providers can be mapped to `[LiGenericQueryResponse]`.
 
 #### liGenericDeleteClient( requestParams: LiGenericDeleteClientRequestParams) 
 Create parameters with `LiGenericDeleteClientRequestParams(liQueryRequestParams: [String: String]?, id: String, collectionsType: LiClientManager.CollectionsType, subResourcePath: String?)`
