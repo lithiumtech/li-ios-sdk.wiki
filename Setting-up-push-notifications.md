@@ -30,7 +30,7 @@ This section describes how to:
 * [Register your app to receive notifications](#register-your-app-to-receive-notifications)
 * [Prepare to receive notifications](#prepare-to-receive-notifications)
 * [Create alert text strings for your app](#create-alert-text-strings-for-your-app)
-* [Create a payload](#create-a-payload)
+* [Notification payload](#Notification-payload)
 
 ### Link APNs to Lithium Community
 
