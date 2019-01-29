@@ -1,5 +1,3 @@
-**The Lithium Community iOS SDK is currently in open**
-
 The Lithium Community iOS SDK helps application developers integrate Lithium Community into iOS applications. The SDK provides support for browsing boards, posting and interacting with messages, managing attachments, sending push notifications, and authenticating users. The library includes APIs to interact with Community's APIs.
 This guide provides information about:
 
