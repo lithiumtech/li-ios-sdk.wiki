@@ -49,67 +49,18 @@ This section describes how to:
 APNs is now enabled for your Community integration.
 
 ### Register your app to receive notifications
-As described in [Apple's Local and Remote Notification Programming Guide](https://developer.apple.com/library/content/documentation/NetworkingInternet/Conceptual/RemoteNotificationsPG/index.html#//apple_ref/doc/uid/TP40008194-CH3-SW1), you configure support for remote notifications at launch no later than the `application:didFinishLaunchingWithOptions:` method of your project's `UIApplication delegate`.
+See Apple's [UserNotifications guide] for instruction about how to configure support for remote notifications.
 
 * Your app will ask to register with APNs
 * Upon successful registration, APNs returns an app-specific device token to the user's device
 * Your app sends the token to your notification server provider
-
-**Note:** Never cache the device token. Retrieve a new device token whenever needed.
-
-**To obtain the device token:**
-
-Initiate registration with APNs using the `registerForRemoteNotifications` method of the `UIApplication` object during app launch. Upon success, iOS receives the token and forwards it to your notification service provider.
-
-Your code will look something like this:
-
-```
-func application(_ application: UIApplication,
-                 didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool {
-    // Configure the user interactions first.
-    self.configureUserInteractions()
-     
-    // Register with APNs
-    UIApplication.shared.registerForRemoteNotifications()
-}
-  
-// Handle remote notification registration.
-func application(_ application: UIApplication,
-                 didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data){
-    // Forward the token to your provider, using a custom method.
-    self.enableRemoteNotificationFeatures()
-    self.forwardTokenToServer(token: deviceToken)
-}
-  
-func application(_ application: UIApplication,
-                 didFailToRegisterForRemoteNotificationsWithError error: Error) {
-    // The token is not currently available.
-    print("Remote notification support is unavailable due to error: \(error.localizedDescription)")
-    self.disableRemoteNotificationFeatures()
-}
-```
 
 Once you obtain the device token, pass the device token as a parameter while performing the login action, as follows:
  ```
 LiSDKManager.shared().liAuthManager.initLoginFlow(from: self, deviceToken: "<your-device-token>", notificationProvider: NotificationProviders.apns)
 ```
 
-On logout lithium backend will clear the user's device token from its storage.
-
-### Prepare to receive notifications
-Add a callback similar to the example below in `AppDelegate.swift`. It will be invoked when your app receives a push notification from your notification server:
-
-```
-// Push notification received
-func application(_ application: UIApplication, didReceiveRemoteNotification data: [AnyHashable : Any]) {  
-    // Print notification payload data
-    print("Push notification received: \(data)")
-}
-```
-
-A callback like this is invoked only when a user has interacted with your push notification (tapped or swiped) from the lock screen/Notification Center, or if your app was open when the push notification was received by the device.
-
-The actual logic to execute upon interaction is up to you. For example, an Accepted Solution push notification might take the user to the accepted post. 
+On sign-out, the Khoros backend will clear the user's device token from its storage.
 
 ### Create alert text strings for your app
 
@@ -159,24 +110,8 @@ Here is an example `aps` dictionary used for a Kudos alert.   The `source`, `typ
 
 
 ## Set up Firebase Cloud Messaging
-This section describes how to:
-
-* [Link Firebase to Lithium Community](#link-firebase-to-lithium-community)
-* [Register your native app with Community](#register-your-native-app-with-community)
-
-### Link Firebase to Lithium Community
-This section describes how to create the bridge between Firebase and your Community application so that Firebase directs notifications from Community to your native app. You'll need to generate a server key in Firebase and add that server key to Community Admin.
-
-**To generate the key:**
-
-1. In the Firebase console, go to **Settings > Cloud Messaging** for your app.
-1. Look for the **Legacy Server Key**.
-    <img src="https://s3-us-west-2.amazonaws.com/lithium-android-sdk/docs/img/legacyServerKeyField.png" alt="Legacy Server Key Field" width="75%" height="75%">
-1. Log into Community and open **Community Admin > System > API Apps**.
-1. Click **Edit** to edit your app configuration (or click **Create** if you have not yet set up your app in Community Admin).
-1. Select the **Options** checkbox.
-1. In the **Push Notification Server Key** field, enter the legacy server key from the Firebase Console. 
-1. Click **Save**. 
+See the [Firebase documentation](https://firebase.google.com/docs/cloud-messaging/) to set up notifications. 
+Their guides describe how to create the bridge between Firebase and your Community application so that Firebase directs notifications from Community to your native app. You'll need to generate a server key in Firebase and add that server key to Community Admin.
 
 
 ### Register your native app with Community
