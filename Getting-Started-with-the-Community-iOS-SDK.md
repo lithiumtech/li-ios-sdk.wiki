@@ -10,13 +10,13 @@ This quick-start guide gets you up and running with the Community iOS SDK.
 
 ## Prerequisites
 Before starting, this guide assumes you have:
-* Access to a Lithium Community instance running version 18.4 or later
+* Access to a Khoros Community instance running version 18.4 or later
 * A Community user account with the **Manage API Apps**  permissions granted in Community Admin 
 * Xcode version 8+ 
 
 ## Getting app credentials 
 
-To communicate with a Community instance, your app needs to have a client ID and secret. Your app will pass these credentials to your Lithium Community when you initialize the SDK, along with a few other details including your Community URL, and your Community tenant ID. You create and manage credentials in **Community Admin > System > API Apps**.
+To communicate with a Community instance, your app needs to have a client ID and secret. Your app will pass these credentials to your Khoros Community when you initialize the SDK, along with a few other details including your Community URL, and your Community tenant ID. You create and manage credentials in **Community Admin > System > API Apps**.
 
 When creating app credentials in Community Admin, you can also configure:
 
@@ -182,4 +182,4 @@ At this point, you're up and running with the Community iOS SDK. From here we re
     * [Setting up push notifications](https://github.com/lithiumtech/li-ios-sdk/wiki)
     * [SDK UI Components](https://github.com/lithiumtech/li-ios-sdk/wiki/Support-UI-Components)
 
-If you are new to Lithium Community, take a look at our [Community primer](https://github.com/lithiumtech/li-ios-sdk/wiki/Community-Primer) to learn about key Community API ad platform concepts.
+If you are new to Khoros Community, take a look at our [Community primer](https://github.com/lithiumtech/li-ios-sdk/wiki/Community-Primer) to learn about key Community API ad platform concepts.
