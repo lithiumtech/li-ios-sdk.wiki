@@ -1,4 +1,4 @@
-The Lithium Community iOS SDK supports [Apple Push Notification (APNs)](https://developer.apple.com/library/content/documentation/NetworkingInternet/Conceptual/RemoteNotificationsPG/APNSOverview.html#//apple_ref/doc/uid/TP40008194-CH8-SW1) and [Firebase Cloud Messaging (FCM)](https://firebase.google.com/docs/cloud-messaging/) for push notifications.
+The Khoros Community iOS SDK supports [Apple Push Notification (APNs)](https://developer.apple.com/library/content/documentation/NetworkingInternet/Conceptual/RemoteNotificationsPG/APNSOverview.html#//apple_ref/doc/uid/TP40008194-CH8-SW1) and [Firebase Cloud Messaging (FCM)](https://firebase.google.com/docs/cloud-messaging/) for push notifications.
 
 * [Before you begin](#before-you-begin)
 * [Set up Apple Push Notification Service](#set-up-apple-push-notification-service)
@@ -26,13 +26,13 @@ This guide assumes:
 
 This section describes how to: 
 
-* [Link APNs to Lithium Community](#link-apns-to-lithium-community)
+* [Link APNs to Khoros Community](#link-apns-to-lithium-community)
 * [Register your app to receive notifications](#register-your-app-to-receive-notifications)
 * [Prepare to receive notifications](#prepare-to-receive-notifications)
 * [Create alert text strings for your app](#create-alert-text-strings-for-your-app)
 * [Notification payload](#Notification-payload)
 
-### Link APNs to Lithium Community
+### Link APNs to Khoros Community
 
 **To add your authentication token to Community Admin:**
 
