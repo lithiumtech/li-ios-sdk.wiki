@@ -1,4 +1,4 @@
-The Community iOS SDK supports browsing through Lithium Communities irrespective of being a logged-in or an anonymous guest. However, to participate in the community activities like posting a question or blog article, replying to a post, or giving kudos to a post, a user must be a signed-in, registered community member.
+The Community iOS SDK supports browsing through Khoros Communities irrespective of being a logged-in or an anonymous guest. However, to participate in the community activities like posting a question or blog article, replying to a post, or giving kudos to a post, a user must be a signed-in, registered community member.
 
 The SDK supports Lithium Registration and LithiumSSO authentication options. After a user authenticates through one of these options and receives the corresponding access keys, the SDK makes calls to the Community REST APIs on behalf of the logged-in user using those keys.
 
@@ -19,14 +19,14 @@ The Community iOS SDK supports the following user authentication options:
 * Custom SSO - Custom SSO integrations require a Lithium Services engagement
 
 ### Lithium Registration
-[Lithium Registration](https://community.lithium.com/t5/Developer-Documentation/bd-p/dev-doc-portal?section=authoverview#registration) is the most basic authentication method. It is configured in Community Admin. A community user creates an account by providing an email, username, and password. Lithium stores all account information. Password management actions such as Forgot Password or Password Reset are done through the platform.
+[Lithium Registration](https://developer.khoros.com/khoroscommunitydevdocs/docs/lithium-registration) is the most basic authentication method. It is configured in Community Admin. A community user creates an account by providing an email, username, and password. Lithium stores all account information. Password management actions such as Forgot Password or Password Reset are done through the platform.
 
 A username, email, and password are required when creating an account, although Lithium Services might have added additional, required registration fields requested by your Community team during launch.
 
 ### LithiumSSO token authentication
-[LithiumSSO](https://community.lithium.com/t5/Developer-Documentation/bd-p/dev-doc-portal?section=authoverview#lithiumSso) uses a token created using the Community API `LithiumSSOClient` class. (See [LithiumSSO token authentication](https://community.lithium.com/t5/Developer-Documentation/bd-p/dev-doc-portal?section=sso) for sample token-generation code.) After creating the token, store the token as a String in a variable.
+[LithiumSSO](https://developer.khoros.com/khoroscommunitydevdocs/docs/lithiumsso-single-sign-on) uses a token created using the Community API `LithiumSSOClient` class. (See [LithiumSSO token authentication](https://developer.khoros.com/khoroscommunitydevdocs/docs/lithiumsso-token) for sample token-generation code.) After creating the token, store the token as a String in a variable.
 
-In addition to our SSO developer documentation mentioned above, also see our [Administrator's guide](https://community.lithium.com/t5/Single-Sign-On-SSO/About-Single-Sign-On-SSO/ta-p/108917) and our article about [configuration options](https://community.lithium.com/t5/Single-Sign-On-SSO/Configure-SSO-options/ta-p/108915) in Community Admin, located in the Documentation Knowledge Base.
+In addition to our SSO developer documentation mentioned above, also see our [Administrator's guide](https://community.khoros.com/t5/Single-Sign-On-SSO/About-Khoros-Single-Sign-On-SSO/ta-p/108917) and our article about [configuration options](https://community.khoros.com/t5/Single-Sign-On-SSO/Configure-SSO-options/ta-p/108915) in Community Admin, located in the Documentation Knowledge Base.
 
 ## Authentication UI
 The SDK launches the Lithium Registration login flow with `LiLoginViewController` where the user enters a username and password. When using SSO, authentication occurs in the background. We do not allow customization to the Lithium Registration UI at this time.
