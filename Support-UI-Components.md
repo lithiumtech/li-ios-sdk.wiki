@@ -1,7 +1,7 @@
-This page summarizes the out-of-the-box user interface (UI) components included with the Community Android SDK's `lia-ui` module. For an overview of our API, see [API providers](API-Reference#about-the-api-providers).
+This page summarizes the out-of-the-box user interface (UI) components included with the Community Android SDK's `lia-ui` module. For an overview of our API, see [Community iOS SDK API reference](Community-iOS-SDK-API-reference#about-the-providers).
 
 * [About the view controllers](#about-the-view-controllers)
-* [Understanding the table components](#understanding-the-table-components)
+* [Understanding table components](#understanding-table-components)
 
 ## About the view controllers
 The Support UI package includes the following view controllers:
@@ -63,4 +63,3 @@ This example screen is used to post a new topic message in the community.
 This example screen shows a user's profile. It includes basic Profile data (avatar and login name) along with recent topics posted by the user.
 
 <img src="https://s3-us-west-2.amazonaws.com/lithium-android-sdk/docs/img/LiProfileTableViewCell.png" alt="Topic Table View Cell" width="75%" height="75%">
-
