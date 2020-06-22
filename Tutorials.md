@@ -5,7 +5,7 @@ This guide provides tutorials for working with the Community iOS SDK API provide
 * [Working with messages](#working-with-messages)
 
 ## Intro to the Client classes
-When you work with our API providers and utility methods to interact with Lithium Community entities like users, messages, kudos, and images, you’ll generally be working with the same set of classes. We’ll give you a quick introduction to them here, as you’ll be seeing these throughout our tutorials.
+When you work with our API providers and utility methods to interact with Khoros Community entities like users, messages, kudos, and images, you’ll generally be working with the same set of classes. We’ll give you a quick introduction to them here, as you’ll be seeing these throughout our tutorials.
 
 * `LiClient` enumerates our API providers. It also contains the properties of the API providers and is used to generate the URLRequest.
 * `LiClientManager` contains the request method you'll be using to perform actions like posting a message, giving a kudo, adding an image, or creating a user using the providers listed in `LiClient`.
