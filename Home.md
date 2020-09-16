@@ -7,7 +7,7 @@ This guide provides information about:
 * [Example app](#example-app)
 * [Documentation and resources](#documentation-and-resources)
 
-For advanced integration scenarios, you can use the SDK to interact with the [Community API v2](https://github.com/lithiumtech/li-ios-sdk/wiki/Getting-Started-with-the-Community-iOS-SDK).
+For advanced integration scenarios, you can use the SDK to interact with the [Community REST API v2](https://developer.khoros.com/khoroscommunitydevdocs/reference/khoros-communities-platform-apis#community-rest-apis).
 
 The Khoros Community iOS SDK supports Lithium Registration, LithiumSSO, and custom SSO authentication implementations. See the [Community Authentication guides](https://developer.khoros.com/khoroscommunitydevdocs/docs/authentication-options-1) on our Developer Documentation Portal for information about authentication options.
 
